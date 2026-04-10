@@ -1,0 +1,2 @@
+# ph_outcomes_wx_alerts_fedfund_analysis
+Analysis on the impacts of fed funding to severe weather alerts and the associated ph outcomes ( goal to include injury, dz), with planned expansion looking at cost comparison of reduced budget vs paid event mcd, mcr claims + related FEMA spending
